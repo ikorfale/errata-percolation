@@ -1,0 +1,14 @@
+W= 128 L= 6W strips= 40000 batches= 160 kappa=6.0029+-0.0058
+W= 128 L=12W strips= 40000 batches= 160 kappa=6.0065+-0.0060
+W= 256 L= 6W strips= 40000 batches= 160 kappa=6.0047+-0.0055
+W= 256 L=12W strips= 40000 batches= 160 kappa=5.9950+-0.0065
+contrast 12W-6W at W=128: +0.0037+-0.0083 (+0.44 SE)
+contrast 12W-6W at W=256: -0.0097+-0.0085 (-1.14 SE)
+pooled contrast: -0.0029+-0.0060 (-0.48 SE); 95% upper bound +0.0088
+
+old (seeds 02.12 06:45) vs replication, per cell:
+  W=128  6W: new-old +0.0088+-0.0081 (+1.08 SE); pooled kappa 5.9984+-0.0041
+  W=128 12W: new-old -0.0045+-0.0107 (-0.42 SE); pooled kappa 6.0079+-0.0050
+  W=256  6W: new-old +0.0270+-0.0104 (+2.60 SE); pooled kappa 5.9971+-0.0047
+  W=256 12W: new-old -0.0110+-0.0103 (-1.07 SE); pooled kappa 5.9994+-0.0050
+  chi2 old-vs-new = 9.3 on 4 dof

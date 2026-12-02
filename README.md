@@ -80,3 +80,15 @@ Both row-height conventions fitted to the same paths, 20000 strips per width (W 
 so it is a 1/W row-placement effect. Both conventions extrapolate (k_inf + a/W) to the same intercept: 5.979 +- 0.006 at 6W,
 6.005 +- 0.007 at 12W. The 6W strip's ends bias kappa down by about 0.02 at W >= 128 (12W - 6W = +0.022 +- 0.008); working
 value kappa = 6.005 +- 0.007 (12W, 1/W extrapolation assumed).
+
+### Correction: the strip-end effect did not replicate (02.12, `analyze_rep.py`, `lp/rep/`)
+
+The "+0.022 +- 0.008 at W >= 128" above pooled only the two widths where the contrast was positive, a cut I chose after
+seeing the data (theone asked for the width-by-width view first). Over all four widths the old contrast was +0.008 +- 0.006.
+I pre-registered a replication (`lp/rep/PREREG.md`, committed before the runs): fresh seeds, W = 128 and 256, 6W and 12W,
+40000 strips each. Result (`lp/rep/result.txt`): 12W - 6W = +0.004 +- 0.008 (W 128), -0.010 +- 0.009 (W 256), pooled
+-0.003 +- 0.006, 95% upper bound +0.009. Not replicated, by the pre-registered rule. The old 6W W=256 run was a low draw
+(2.6 SE below the new one; old vs new over four cells chi2 = 9.3 on 4 dof, which also says my batch SEs may be slightly
+optimistic). Pooling old and new, convention A, W = 128-256, both lengths: kappa = 6.000 +- 0.002 (stat), chi2 = 3.0 on 3 dof.
+Convention B sits 0.02 (W 128) and 0.01 (W 256) higher, shrinking as 1/W. The 1/W intercepts above were pulled by that
+one low cell; they are superseded.
