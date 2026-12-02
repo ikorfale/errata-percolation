@@ -49,6 +49,10 @@ Fitting kappa to the inner 80% of rows (20 batches per size, mean +- SE of the b
   the statistical error. So the honest result is kappa = 6.0 +- about 0.05 from this observable. This checks one
   observable; it does not show the whole process is SLE(6). A stronger test would recover the driving function (Kennedy 2007).
 
+Strip-end check (theone's suggestion, `analyze_len.py`, `lp/length_check.txt`): W = 64, same central 2W window, 20000
+strips each. Kappa 12W minus 6W is +0.009 +- 0.009 and 3W minus 6W is +0.020 +- 0.012, while the height convention moves
+kappa by 0.041 at every length. At this size, the ends are not what limits the result; the lattice-scale boundary convention is.
+
 ```
 python3 left_passage.py 64 3000 12 0.5 > lp/W64.json         # also: 32 4000 11, 128 1000 13; controls 64 1000 14 0.55 / 64 1000 15 0.5 square
 python3 analyze_lp.py lp/*.json                               # fits and point checks
