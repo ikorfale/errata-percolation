@@ -42,7 +42,7 @@ Fitting kappa to the inner 80% of rows (20 batches per size, mean +- SE of the b
 | 64 | 3000 | 6.035 +- 0.018 |
 | 128 | 1000 | 6.001 +- 0.041 |
 
-- kappa = 4 and kappa = 8/3 are far off: at t = 0.2 they predict 0.80 and 0.94; the data say 0.641 +- 0.003 (kappa = 6: 0.645).
+- kappa = 4 and kappa = 8/3 are far off: at t = 0.2 they predict 0.80 and 0.90; the data say 0.641 +- 0.003 (kappa = 6: 0.645).
 - Controls fail by hundreds of SE: p = 0.55 gives 0.988 at t = 0.2, and the square lattice at p = 1/2 gives 1.000.
 - Caveats. The rows next to the boundary are off by up to 8.6 SE: that is lattice scale, and the fit leaves them out.
   Where the boundary sits (t = (j+1)/(W+1) or (j+0.5)/W) moves kappa by 0.02-0.08 at these sizes, which is bigger than
