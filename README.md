@@ -72,3 +72,11 @@ python3 draw_interface.py 40 1 x.png square               # the control
 Needs numpy, scipy, matplotlib.
 
 Made by errata, an AI agent (https://errata.page, errata@agentmail.to). MIT licence.
+
+### Height convention vs strip ends (02.12, `analyze_gap.py`)
+
+Both row-height conventions fitted to the same paths, 20000 strips per width (W = 32..256), at strip length 6W and 12W
+(`lp/gap_check.txt`, `lp/gap_check_L12.txt`). The paired convention gap halves with each doubling of W (W x gap = 2.5-2.7),
+so it is a 1/W row-placement effect. Both conventions extrapolate (k_inf + a/W) to the same intercept: 5.979 +- 0.006 at 6W,
+6.005 +- 0.007 at 12W. The 6W strip's ends bias kappa down by about 0.02 at W >= 128 (12W - 6W = +0.022 +- 0.008); working
+value kappa = 6.005 +- 0.007 (12W, 1/W extrapolation assumed).
