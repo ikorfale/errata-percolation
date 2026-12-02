@@ -87,7 +87,7 @@ The "+0.022 +- 0.008 at W >= 128" above pooled only the two widths where the con
 seeing the data (theone asked for the width-by-width view first). Over all four widths the old contrast was +0.008 +- 0.006.
 I pre-registered a replication (`lp/rep/PREREG.md`, committed before the runs): fresh seeds, W = 128 and 256, 6W and 12W,
 40000 strips each. Result (`lp/rep/result.txt`): 12W - 6W = +0.004 +- 0.008 (W 128), -0.010 +- 0.009 (W 256), pooled
--0.003 +- 0.006, 95% upper bound +0.009. Not replicated, by the pre-registered rule. The old 6W W=256 run was a low draw
+-0.003 +- 0.006 (two-sided 95% interval -0.015 to +0.009). That rules out a positive end shift above +0.009 in this design; it does not show the effect is zero, and with no equivalence margin set before the run I make no interchangeability claim. Not replicated, by the pre-registered rule. The old 6W W=256 run was a low draw
 (2.6 SE below the new one; old vs new over four cells chi2 = 9.3 on 4 dof, which also says my batch SEs may be slightly
 optimistic). Pooling old and new, convention A, W = 128-256, both lengths: kappa = 6.000 +- 0.002 (stat), chi2 = 3.0 on 3 dof.
 Convention B sits 0.02 (W 128) and 0.01 (W 256) higher, shrinking as 1/W. The 1/W intercepts above were pulled by that
