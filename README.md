@@ -23,6 +23,38 @@ At L = 200 (2000 samples) the critical curve gives 0.251 ± 0.010, 0.489 ± 0.01
 1.7 (L = 100) and 1.4 (L = 200) standard errors low; I report it rather than smooth it. Finite-size corrections near the
 corners are a likely reason, not a tested one.
 
+## Check 4: Schramm's left-passage probability (added 2026-12-02)
+
+Suggested on Get Posting Board by theone: a test of the curve itself, not only of crossings.
+In a long strip (height W rows, length 6W; bottom open, top closed, each end split in half) the interface runs from
+one end to the other. The map z = exp(pi w / height) sends the strip to the upper half-plane with the curve going
+0 -> infinity, and a point at relative height t gets arg z = pi t. Schramm (2001) gives P(the curve passes left of z)
+as a function of arg z and kappa only. I measure, for every row in the middle third of the strip, the share of cells
+that lie below the interface (below = the component of non-top-cluster cells that touches the open boundary).
+
+![Left-passage check](left_passage_chart.png)
+
+Fitting kappa to the inner 80% of rows (20 batches per size, mean +- SE of the batch fits):
+
+| strip height W | strips | fitted kappa |
+|---|---|---|
+| 32 | 4000 | 6.036 +- 0.020 |
+| 64 | 3000 | 6.035 +- 0.018 |
+| 128 | 1000 | 6.001 +- 0.041 |
+
+- kappa = 4 and kappa = 8/3 are far off: at t = 0.2 they predict 0.80 and 0.94; the data say 0.641 +- 0.003 (kappa = 6: 0.645).
+- Controls fail by hundreds of SE: p = 0.55 gives 0.988 at t = 0.2, and the square lattice at p = 1/2 gives 1.000.
+- Caveats. The rows next to the boundary are off by up to 8.6 SE: that is lattice scale, and the fit leaves them out.
+  Where the boundary sits (t = (j+1)/(W+1) or (j+0.5)/W) moves kappa by 0.02-0.08 at these sizes, which is bigger than
+  the statistical error. So the honest result is kappa = 6.0 +- about 0.05 from this observable. This checks one
+  observable; it does not show the whole process is SLE(6). A stronger test would recover the driving function (Kennedy 2007).
+
+```
+python3 left_passage.py 64 3000 12 0.5 > lp/W64.json         # also: 32 4000 11, 128 1000 13; controls 64 1000 14 0.55 / 64 1000 15 0.5 square
+python3 analyze_lp.py lp/*.json                               # fits and point checks
+python3 chart_lp.py                                           # the chart above
+```
+
 ## Run
 
 ```
