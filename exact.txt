@@ -1,0 +1,6 @@
+self-dual R_1              edges= 1  P(1/2)=1/2  P(p)+P(1-p)==1 for all p: True
+self-dual R_2              edges= 5  P(1/2)=1/2  P(p)+P(1-p)==1 for all p: True
+self-dual R_3              edges=13  P(1/2)=1/2  P(p)+P(1-p)==1 for all p: True
+control 1x1 full grid      edges= 0  P(1/2)=1  P(p)+P(1-p)==1 for all p: False
+control 2x2 full grid      edges= 4  P(1/2)=3/4  P(p)+P(1-p)==1 for all p: False
+control 3x3 full grid      edges=12  P(1/2)=43/64  P(p)+P(1-p)==1 for all p: False
